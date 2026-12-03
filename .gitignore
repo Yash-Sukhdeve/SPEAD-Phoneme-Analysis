@@ -1,0 +1,23 @@
+# Environments and dependencies
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+
+# Temporary decoded audio, MFA chunks, and QA previews
+tmp/
+qa/
+SPEAD_Phoneme_Analysis/tmp/
+SPEAD_Phoneme_Analysis/qa/
+
+# Never commit raw audio recordings
+*.wav
+*.m4a
+*.mp3
+*.flac
+*.ogg
+*.opus
+
+# OS / misc scratch
+.DS_Store
+update

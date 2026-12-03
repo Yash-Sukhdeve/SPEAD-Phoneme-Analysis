@@ -1,0 +1,43 @@
+{
+  "records": 100,
+  "valid_age_records": 99,
+  "invalid_cells": [
+    {
+      "subject": 65,
+      "field": "Age",
+      "value": "P"
+    }
+  ],
+  "age": {
+    "min": 18,
+    "max": 41,
+    "mean": 24.727272727272727,
+    "median": 22,
+    "population_sd": 6.149350268410447
+  },
+  "gender_codes": {
+    "F": 30,
+    "M": 70
+  },
+  "race_codes": {
+    "A": 25,
+    "B": 17,
+    "C": 34,
+    "H": 3,
+    "I": 13,
+    "M": 5,
+    "O": 2,
+    "P": 1
+  },
+  "age_bins": {
+    "18-20": 38,
+    "21-29": 37,
+    "30-39": 22,
+    "40-49": 2
+  },
+  "caveats": [
+    "Race values are codes; no codebook was supplied, so labels are not inferred.",
+    "No native-language, accent, dialect-region, or script-assignment columns are present.",
+    "Subject 65 has non-numeric Age='P'; age summaries use 99 valid ages."
+  ]
+}

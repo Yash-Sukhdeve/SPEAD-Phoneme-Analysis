@@ -1,0 +1,21 @@
+{
+  "extractor": "pypdf.PdfReader.extract_text",
+  "files": [
+    {
+      "label": "LP_script",
+      "source": "inputs/LP_script.pdf",
+      "source_sha256": "0d37b9ef8f5d0c056f8dfe8b3c9f9164a2dce2be2caaf4a344c97d986f126279",
+      "page_count": 2,
+      "output": "working/lp_raw.txt",
+      "characters": 5060
+    },
+    {
+      "label": "df_script",
+      "source": "inputs/df_script.pdf",
+      "source_sha256": "a04c74676ae9bdd70c5480a7bb292930f50209455185a2e8e94dc367fd7dc4cc",
+      "page_count": 2,
+      "output": "working/df_raw.txt",
+      "characters": 7453
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "df_script_recorded_speakers": 100,
+  "lp_script_recorded_speakers": 18,
+  "source_note": "Counts supplied in prior SPEAD project documentation. The attached metadata contains 100 participants but does not encode script assignment, so the LP count is a declared protocol assumption rather than an inference from SPEAD_metadata.csv.",
+  "use": "Project transcript-level counts to raw corpus token counts. These projections do not create new lexical or phonotactic contexts."
+}

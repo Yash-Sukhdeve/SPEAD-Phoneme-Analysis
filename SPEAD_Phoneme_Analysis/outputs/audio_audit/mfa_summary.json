@@ -1,0 +1,11 @@
+{
+  "aligner": "Montreal Forced Aligner 3.3.9 (english_us_arpa acoustic + augmented english_us_arpa.dict)",
+  "total_chunks_submitted": 5599,
+  "total_chunks_aligned": 5419,
+  "chunk_alignment_rate_pct": 96.79,
+  "total_arpabet_phones_aligned": 411606,
+  "total_spn_oov_intervals": 309,
+  "spn_rate_pct": 0.075,
+  "df_complete_readings_in_mfa_mean": 94,
+  "lp_single_readings_in_mfa_mean": 21
+}

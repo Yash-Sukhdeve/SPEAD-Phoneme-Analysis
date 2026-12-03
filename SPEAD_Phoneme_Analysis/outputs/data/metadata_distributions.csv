@@ -1,0 +1,15 @@
+variable,category,count,percentage
+gender_code,F,30,30.0
+gender_code,M,70,70.0
+race_code,A,25,25.0
+race_code,B,17,17.0
+race_code,C,34,34.0
+race_code,H,3,3.0
+race_code,I,13,13.0
+race_code,M,5,5.0
+race_code,O,2,2.0
+race_code,P,1,1.0
+age_bin,18-20,38,38.38383838383838
+age_bin,21-29,37,37.37373737373738
+age_bin,30-39,22,22.22222222222222
+age_bin,40-49,2,2.0202020202020203

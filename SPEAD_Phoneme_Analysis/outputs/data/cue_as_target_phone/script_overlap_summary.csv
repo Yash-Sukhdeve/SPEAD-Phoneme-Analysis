@@ -1,0 +1,3 @@
+unit,lp_unique,df_unique,intersection,union,jaccard,lp_only,df_only
+within_word_diphone,326,448,276,498,0.5542168674698795,50,172
+within_word_triphone,382,904,202,1084,0.1863468634686347,180,702

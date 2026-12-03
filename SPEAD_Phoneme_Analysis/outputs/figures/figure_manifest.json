@@ -1,0 +1,17 @@
+{
+  "figures": [
+    "fig01_phone_inventory_and_density.png",
+    "fig02_rare_phone_zoom.png",
+    "fig03_within_word_diphone_heatmaps.png",
+    "fig04_ngram_coverage_and_repetition.png",
+    "fig05_df_phone_lexical_diversity.png",
+    "fig06_word_position_coverage.png",
+    "fig07_metadata_distributions.png",
+    "fig08_pronunciation_cue_sensitivity.png",
+    "fig09_variant_and_benchmark_comparison.png",
+    "fig10_audio_vad_wer_and_mfa_realized.png"
+  ],
+  "source_data": "outputs/data",
+  "cue_sensitivity_data": "outputs/data/cue_as_target_phone",
+  "note": "Every figure is generated directly from CSV/JSON outputs; no values are manually embedded."
+}

@@ -1,0 +1,354 @@
+{
+  "asr_model": "Systran/faster-whisper-large-v3",
+  "vad_methods": [
+    "Silero VAD (faster_whisper.vad)",
+    "WebRTC VAD (aggressiveness=2, 30ms frames)"
+  ],
+  "total_audio_files": 130,
+  "total_duration_hours": 15.662,
+  "df_subjects_present": 98,
+  "lp_subjects_present": 18,
+  "df_missing_subject_ids_1_to_100": [
+    10,
+    87
+  ],
+  "onset_status_counts": {
+    "OK": 123,
+    "IMMEDIATE_ONSET_CHECK_CLIPPING": 3,
+    "NO_OR_MINIMAL_SPEECH": 3,
+    "DELAYED_ONSET_GT_10S": 1
+  },
+  "matched_script_counts": {
+    "YES": 95,
+    "NO": 35
+  },
+  "script_match_flag_counts": {
+    "MATCHED_CLEAN": 45,
+    "MISMATCH_HIGH_DIVERGENCE": 10,
+    "MATCHED_MINOR_DISFLUENCIES": 50,
+    "MISMATCH_OUT_OF_ORDER": 3,
+    "MISMATCH_PARTIAL_INCOMPLETE": 10,
+    "MISMATCH_SPLIT_PART": 5,
+    "MISMATCH_DOUBLE_READING_2X": 4,
+    "MISMATCH_SILENT_NO_SPEECH": 3
+  },
+  "mismatched_files": [
+    {
+      "filename": "df_sub001.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_HIGH_DIVERGENCE",
+      "wer_pct": 27.7,
+      "coverage_pct": 84.7,
+      "bag_recall_pct": 89.3,
+      "reason": "High word error / divergence (WER 27.7%, cov 84.7%)"
+    },
+    {
+      "filename": "df_sub003.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_HIGH_DIVERGENCE",
+      "wer_pct": 28.9,
+      "coverage_pct": 80.7,
+      "bag_recall_pct": 83.8,
+      "reason": "High word error / divergence (WER 28.9%, cov 80.7%)"
+    },
+    {
+      "filename": "df_sub008.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_HIGH_DIVERGENCE",
+      "wer_pct": 26.0,
+      "coverage_pct": 84.5,
+      "bag_recall_pct": 88.2,
+      "reason": "High word error / divergence (WER 26.0%, cov 84.5%)"
+    },
+    {
+      "filename": "df_sub039.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_OUT_OF_ORDER",
+      "wer_pct": 105.5,
+      "coverage_pct": 47.8,
+      "bag_recall_pct": 97.0,
+      "reason": "Script words present (bag recall 97.0%) but read out of order (linear cov 47.8%)"
+    },
+    {
+      "filename": "df_sub042.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_HIGH_DIVERGENCE",
+      "wer_pct": 25.2,
+      "coverage_pct": 83.7,
+      "bag_recall_pct": 85.5,
+      "reason": "High word error / divergence (WER 25.2%, cov 83.7%)"
+    },
+    {
+      "filename": "df_sub045.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_PARTIAL_INCOMPLETE",
+      "wer_pct": 30.2,
+      "coverage_pct": 74.5,
+      "bag_recall_pct": 79.0,
+      "reason": "Incomplete script coverage (linear cov 74.5%, bag recall 79.0%)"
+    },
+    {
+      "filename": "df_sub048.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_OUT_OF_ORDER",
+      "wer_pct": 25.3,
+      "coverage_pct": 79.6,
+      "bag_recall_pct": 82.9,
+      "reason": "Script words present (bag recall 82.9%) but read out of order (linear cov 79.6%)"
+    },
+    {
+      "filename": "df_sub053.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_HIGH_DIVERGENCE",
+      "wer_pct": 29.6,
+      "coverage_pct": 84.9,
+      "bag_recall_pct": 88.0,
+      "reason": "High word error / divergence (WER 29.6%, cov 84.9%)"
+    },
+    {
+      "filename": "df_sub054.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_HIGH_DIVERGENCE",
+      "wer_pct": 29.8,
+      "coverage_pct": 88.4,
+      "bag_recall_pct": 90.1,
+      "reason": "High word error / divergence (WER 29.8%, cov 88.4%)"
+    },
+    {
+      "filename": "df_sub055.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_PARTIAL_INCOMPLETE",
+      "wer_pct": 38.9,
+      "coverage_pct": 73.6,
+      "bag_recall_pct": 78.1,
+      "reason": "Incomplete script coverage (linear cov 73.6%, bag recall 78.1%)"
+    },
+    {
+      "filename": "df_sub060.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_PARTIAL_INCOMPLETE",
+      "wer_pct": 35.8,
+      "coverage_pct": 73.3,
+      "bag_recall_pct": 78.1,
+      "reason": "Incomplete script coverage (linear cov 73.3%, bag recall 78.1%)"
+    },
+    {
+      "filename": "df_sub064.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_HIGH_DIVERGENCE",
+      "wer_pct": 55.3,
+      "coverage_pct": 75.7,
+      "bag_recall_pct": 81.4,
+      "reason": "High word error / divergence (WER 55.3%, cov 75.7%)"
+    },
+    {
+      "filename": "df_sub065.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_PARTIAL_INCOMPLETE",
+      "wer_pct": 59.2,
+      "coverage_pct": 69.0,
+      "bag_recall_pct": 78.1,
+      "reason": "Incomplete script coverage (linear cov 69.0%, bag recall 78.1%)"
+    },
+    {
+      "filename": "df_sub067.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_HIGH_DIVERGENCE",
+      "wer_pct": 26.0,
+      "coverage_pct": 89.3,
+      "bag_recall_pct": 90.8,
+      "reason": "High word error / divergence (WER 26.0%, cov 89.3%)"
+    },
+    {
+      "filename": "df_sub073_1.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_SPLIT_PART",
+      "wer_pct": 50.7,
+      "coverage_pct": 50.0,
+      "bag_recall_pct": 50.5,
+      "reason": "Partial split recording (coverage 50.0%, len ratio 0.52x)"
+    },
+    {
+      "filename": "df_sub073_2.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_SPLIT_PART",
+      "wer_pct": 52.8,
+      "coverage_pct": 47.3,
+      "bag_recall_pct": 47.4,
+      "reason": "Partial split recording (coverage 47.3%, len ratio 0.48x)"
+    },
+    {
+      "filename": "df_sub073_extra.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_SPLIT_PART",
+      "wer_pct": 71.8,
+      "coverage_pct": 29.4,
+      "bag_recall_pct": 30.8,
+      "reason": "Partial split recording (coverage 29.4%, len ratio 0.32x)"
+    },
+    {
+      "filename": "df_sub074.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_PARTIAL_INCOMPLETE",
+      "wer_pct": 44.0,
+      "coverage_pct": 65.6,
+      "bag_recall_pct": 75.5,
+      "reason": "Incomplete script coverage (linear cov 65.6%, bag recall 75.5%)"
+    },
+    {
+      "filename": "df_sub076.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_HIGH_DIVERGENCE",
+      "wer_pct": 25.2,
+      "coverage_pct": 86.9,
+      "bag_recall_pct": 89.6,
+      "reason": "High word error / divergence (WER 25.2%, cov 86.9%)"
+    },
+    {
+      "filename": "df_sub079.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_PARTIAL_INCOMPLETE",
+      "wer_pct": 57.0,
+      "coverage_pct": 63.6,
+      "bag_recall_pct": 72.6,
+      "reason": "Incomplete script coverage (linear cov 63.6%, bag recall 72.6%)"
+    },
+    {
+      "filename": "df_sub080_1.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_SPLIT_PART",
+      "wer_pct": 54.2,
+      "coverage_pct": 50.0,
+      "bag_recall_pct": 51.5,
+      "reason": "Partial split recording (coverage 50.0%, len ratio 0.55x)"
+    },
+    {
+      "filename": "df_sub080_2.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_SPLIT_PART",
+      "wer_pct": 57.1,
+      "coverage_pct": 47.0,
+      "bag_recall_pct": 49.8,
+      "reason": "Partial split recording (coverage 47.0%, len ratio 0.52x)"
+    },
+    {
+      "filename": "df_sub084_LP.m4a",
+      "script_type": "LP_script",
+      "script_match_flag": "MISMATCH_DOUBLE_READING_2X",
+      "wer_pct": 114.49,
+      "coverage_pct": 99.09,
+      "bag_recall_pct": 99.87,
+      "reason": "Script read twice in one file (len ratio 2.13x, cov 99.1%)"
+    },
+    {
+      "filename": "df_sub085.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_PARTIAL_INCOMPLETE",
+      "wer_pct": 56.4,
+      "coverage_pct": 44.5,
+      "bag_recall_pct": 46.8,
+      "reason": "Incomplete script coverage (linear cov 44.5%, bag recall 46.8%)"
+    },
+    {
+      "filename": "df_sub085_LP.m4a",
+      "script_type": "LP_script",
+      "script_match_flag": "MISMATCH_DOUBLE_READING_2X",
+      "wer_pct": 110.31,
+      "coverage_pct": 93.73,
+      "bag_recall_pct": 99.22,
+      "reason": "Script read twice in one file (len ratio 2.02x, cov 93.7%)"
+    },
+    {
+      "filename": "df_sub086_LP.m4a",
+      "script_type": "LP_script",
+      "script_match_flag": "MISMATCH_DOUBLE_READING_2X",
+      "wer_pct": 113.45,
+      "coverage_pct": 99.74,
+      "bag_recall_pct": 100.0,
+      "reason": "Script read twice in one file (len ratio 2.13x, cov 99.7%)"
+    },
+    {
+      "filename": "df_sub088_LP1.m4a",
+      "script_type": "LP_script",
+      "script_match_flag": "MISMATCH_HIGH_DIVERGENCE",
+      "wer_pct": 37.73,
+      "coverage_pct": 89.43,
+      "bag_recall_pct": 91.78,
+      "reason": "High word error / divergence (WER 37.7%, cov 89.4%)"
+    },
+    {
+      "filename": "df_sub089.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_PARTIAL_INCOMPLETE",
+      "wer_pct": 75.0,
+      "coverage_pct": 28.8,
+      "bag_recall_pct": 33.4,
+      "reason": "Incomplete script coverage (linear cov 28.8%, bag recall 33.4%)"
+    },
+    {
+      "filename": "df_sub089_LP1.m4a",
+      "script_type": "LP_script",
+      "script_match_flag": "MISMATCH_PARTIAL_INCOMPLETE",
+      "wer_pct": 94.78,
+      "coverage_pct": 5.22,
+      "bag_recall_pct": 5.35,
+      "reason": "Incomplete script coverage (linear cov 5.2%, bag recall 5.4%)"
+    },
+    {
+      "filename": "df_sub089_LP2.m4a",
+      "script_type": "LP_script",
+      "script_match_flag": "MISMATCH_PARTIAL_INCOMPLETE",
+      "wer_pct": 94.78,
+      "coverage_pct": 5.22,
+      "bag_recall_pct": 5.35,
+      "reason": "Incomplete script coverage (linear cov 5.2%, bag recall 5.4%)"
+    },
+    {
+      "filename": "df_sub090_LP1_LP2.m4a",
+      "script_type": "LP_script",
+      "script_match_flag": "MISMATCH_DOUBLE_READING_2X",
+      "wer_pct": 110.18,
+      "coverage_pct": 96.08,
+      "bag_recall_pct": 99.61,
+      "reason": "Script read twice in one file (len ratio 2.06x, cov 96.1%)"
+    },
+    {
+      "filename": "df_sub094.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_SILENT_NO_SPEECH",
+      "wer_pct": 100.0,
+      "coverage_pct": 0.0,
+      "bag_recall_pct": 0.0,
+      "reason": "Silent or near-silent audio (<1s speech / 0 words)"
+    },
+    {
+      "filename": "df_sub094_LP1.m4a",
+      "script_type": "LP_script",
+      "script_match_flag": "MISMATCH_SILENT_NO_SPEECH",
+      "wer_pct": 100.0,
+      "coverage_pct": 0.0,
+      "bag_recall_pct": 0.0,
+      "reason": "Silent or near-silent audio (<1s speech / 0 words)"
+    },
+    {
+      "filename": "df_sub094_LP2.m4a",
+      "script_type": "LP_script",
+      "script_match_flag": "MISMATCH_SILENT_NO_SPEECH",
+      "wer_pct": 100.0,
+      "coverage_pct": 0.0,
+      "bag_recall_pct": 0.0,
+      "reason": "Silent or near-silent audio (<1s speech / 0 words)"
+    },
+    {
+      "filename": "df_sub097.m4a",
+      "script_type": "df_script",
+      "script_match_flag": "MISMATCH_OUT_OF_ORDER",
+      "wer_pct": 25.0,
+      "coverage_pct": 78.8,
+      "bag_recall_pct": 82.9,
+      "reason": "Script words present (bag recall 82.9%) but read out of order (linear cov 78.8%)"
+    }
+  ],
+  "df_subject_mean_wer_pct": 19.13,
+  "lp_subject_mean_wer_pct": 42.66
+}
