@@ -27,7 +27,9 @@ Across both scripts:
 ## Rebuild
 
 The supplied outputs were built with Python 3.11+, Node.js 20+, and the pinned
-dependencies in `requirements.txt`, `package.json`, and `package-lock.json`.
+dependencies in `requirements.txt`, `package.json`, and `package-lock.json`. On
+Debian/Ubuntu systems, ensure the OS `python3-venv` package is installed so
+`python3 -m venv .venv` has `ensurepip` available.
 
 ```bash
 python3 -m venv .venv
@@ -35,6 +37,7 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 npm ci
 bash run_all.sh
+sha256sum -c SHA256SUMS.txt
 ```
 
 `run_all.sh` uses `CODEX_PRIMARY_RUNTIME_PYTHON` and

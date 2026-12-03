@@ -8,7 +8,9 @@ import zipfile
 from pathlib import Path
 
 
-EXCLUDED_PARTS = {".venv", "node_modules", "qa", "tmp"}
+EXCLUDED_PARTS = {".venv", "__pycache__", "node_modules", "qa", "tmp"}
+EXCLUDED_SUFFIXES = {".pyc", ".pyo"}
+EXCLUDED_NAMES = {".DS_Store"}
 ARCHIVE_NAME = "SPEAD_Phoneme_Analysis_Reproducible_Package.zip"
 
 
@@ -24,6 +26,8 @@ def main() -> None:
             continue
         relative = path.relative_to(root)
         if any(part in EXCLUDED_PARTS for part in relative.parts):
+            continue
+        if path.name in EXCLUDED_NAMES or path.suffix in EXCLUDED_SUFFIXES:
             continue
         entries.append((relative.as_posix(), path))
     prefix = root.name

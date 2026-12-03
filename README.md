@@ -34,10 +34,14 @@
 - **Workbook formula invariant**: `scripts/build_workbook.mjs` and `scripts/build_workbook_openpyxl.py` link `Executive Summary` KPI cards to `'Ngram Summary'!I2`, `'Ngram Summary'!I3`, `'Ngram Summary'!U4/100`, and `'Ngram Summary'!V4/100`. Append any new columns in `transcript_and_ngram_summary.csv` after column `V`—never shift columns `A`–`V`.
 
 ## Rebuild & Verification
-From `SPEAD_Phoneme_Analysis/`:
+From `SPEAD_Phoneme_Analysis/` (with Python 3.11+ including `python3-venv` on Debian/Ubuntu, and Node.js 20+):
 ```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+npm ci
 bash run_all.sh
 sha256sum -c SHA256SUMS.txt
 ```
-- Python environment: `.venv/` (Python 3.12 with `requirements.txt`, including `openpyxl==3.1.5` for portable XLSX generation when `@oai/artifact-tool` is unavailable).
+- Python environment: `.venv/` (`requirements.txt`, including `openpyxl==3.1.5` for portable XLSX generation when `@oai/artifact-tool` is unavailable).
 - Node dependencies: `npm ci` (`cmu-pronouncing-dictionary@^3.0.0`).

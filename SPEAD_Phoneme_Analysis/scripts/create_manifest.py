@@ -8,8 +8,10 @@ import hashlib
 from pathlib import Path
 
 
-EXCLUDED_PARTS = {".venv", "node_modules", "qa", "tmp"}
+EXCLUDED_PARTS = {".venv", "__pycache__", "node_modules", "qa", "tmp"}
+EXCLUDED_SUFFIXES = {".pyc", ".pyo"}
 EXCLUDED_NAMES = {
+    ".DS_Store",
     "SHA256SUMS.txt",
     "SPEAD_Phoneme_Analysis_Reproducible_Package.zip",
 }
@@ -35,7 +37,7 @@ def main() -> None:
         relative = path.relative_to(root)
         if any(part in EXCLUDED_PARTS for part in relative.parts):
             continue
-        if path.name in EXCLUDED_NAMES:
+        if path.name in EXCLUDED_NAMES or path.suffix in EXCLUDED_SUFFIXES:
             continue
         candidates.append((relative.as_posix(), path))
     lines = [f"{digest(path)}  {relative}" for relative, path in sorted(candidates)]
